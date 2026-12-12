@@ -3,7 +3,7 @@ vim.opt.winborder = 'rounded'
 
 -- Cursor
 vim.opt.cursorline = true
-vim.opt.guicursor = ''
+-- vim.opt.guicursor = ''
 
 -- Autocomplete
 vim.opt.autocomplete = false
