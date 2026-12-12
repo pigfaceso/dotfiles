@@ -13,7 +13,7 @@ set +o allexport
 stty -ixon
 
 # Vi mode
-set -o vi
+# set -o vi
 
 # Bash shell options
 shopt -s checkwinsize
@@ -48,18 +48,13 @@ bind -x '"\C-o":"fzf-file-widget"'
 # [[ -n $(command -v starship) ]] && eval "$(starship init bash)"
 
 # Function
-function cd() {
-  __zoxide_z "$@" && ls
-}
-
-function cdi() {
-  __zoxide_zi "$@" && ls
-}
-
-# Source programs
-[[ -n $(command -v fzf) ]] && eval "$(fzf --bash)"
-[[ -n $(command -v direnv) ]] && eval "$(direnv hook bash)"
-[[ -n $(command -v zoxide) ]] && eval "$(zoxide init --cmd cd bash)"
+# function cd() {
+#   __zoxide_z "$@" && ls
+# }
+#
+# function cdi() {
+#   __zoxide_zi "$@" && ls
+# }
 
 # Start tmux
 if [[ -z $TMUX ]]; then
