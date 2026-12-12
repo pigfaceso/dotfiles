@@ -11,6 +11,7 @@ unlink $LOCAL_BIN_DIR/tmux-start
 unlink $HOME/.git-prompt.sh
 unlink $HOME/.bash_profile
 unlink $HOME/.bashrc
+unlink $HOME/.inputrc
 unlink $HOME/.nnn
 
 # Config path
