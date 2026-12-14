@@ -3,8 +3,8 @@ local groups = {
   'NormalNC',
   'NormalFloat',
   'SignColumn',
-  'StatusLine',
-  'StatusLineNC',
+  -- 'StatusLine',
+  -- 'StatusLineNC',
   'EndOfBuffer',
 }
 

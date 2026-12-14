@@ -23,7 +23,6 @@ export VISUAL=nvim
 export WWW_HOME="https://lite.duckduckgo.com/lite/"
 
 export FZF_CTRL_T_OPTS="
-  --walker file,follow,hidden
   --walker-skip .git,node_modules,target
   --preview 'bat -n --color=always {}'
   --bind 'ctrl-/:toggle-preview,ctrl-y:execute-silent(echo {} | clipboard)+abort'"

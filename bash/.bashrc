@@ -32,20 +32,21 @@ alias cl="clear"
 [[ -n $(command -v glow) ]] && alias glow="glow -p"
 
 # Prompt
-PROMPT_COMMAND='history -a; history -c; history -r'
+# PROMPT_COMMAND='history -a; history -c; history -r'
 PS1='[\W]\[\e[2m\]$(__git_ps1 " git:(%s)")\[\e[0m\]'
 PS1="$PS1"'\n'
 PS1="$PS1"'[$?]\$ '
-
-# Keybind
-bind '"\C-f":"tmux-sessionizer\n"'
-bind -x '"\C-o":"fzf-file-widget"'
 
 # Source programs
 [[ -n $(command -v fzf) ]] && eval "$(fzf --bash)"
 [[ -n $(command -v direnv) ]] && eval "$(direnv hook bash)"
 [[ -n $(command -v zoxide) ]] && eval "$(zoxide init --cmd cd bash)"
 # [[ -n $(command -v starship) ]] && eval "$(starship init bash)"
+
+# Keybind
+bind '"\C-r": reverse-search-history'
+bind '"\C-f":"tmux-sessionizer\n"'
+bind -x '"\C-o":"fzf-file-widget"'
 
 # Function
 # function cd() {
@@ -57,6 +58,10 @@ bind -x '"\C-o":"fzf-file-widget"'
 # }
 
 # Start tmux
-if [[ -z $TMUX ]]; then
-  tmux attach -t $USER 2> /dev/null || tmux new -s $USER
-fi
+# if [[ -z $TMUX ]]; then
+#   tmux attach -t $USER 2> /dev/null || tmux new -s $USER
+# fi
+
+# if [[ -z $TMUX ]]; then
+#   tmux attach 2> /dev/null
+# fi
