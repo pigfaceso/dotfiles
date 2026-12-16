@@ -33,7 +33,7 @@ alias cl="clear"
 
 # Prompt
 # PROMPT_COMMAND='history -a; history -c; history -r'
-PS1='[\W]\[\e[2m\]$(__git_ps1 " git:(%s)")\[\e[0m\]'
+PS1='[\w]\[\e[2m\]$(__git_ps1 " git:(%s)")\[\e[0m\]'
 PS1="$PS1"'\n'
 PS1="$PS1"'[$?]\$ '
 
