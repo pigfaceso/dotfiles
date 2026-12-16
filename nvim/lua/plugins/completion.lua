@@ -1,7 +1,7 @@
 vim.api.nvim_create_autocmd('InsertEnter', { once = true, callback = function ()
   vim.pack.add({
     { src = 'https://github.com/saghen/blink.cmp', version = vim.version.range('^1'), name = 'blink.cmp' },
-    { src = 'https://github.com/mikavilpas/blink-ripgrep.nvim', name = 'blink-ripgrep' },
+    -- { src = 'https://github.com/mikavilpas/blink-ripgrep.nvim', name = 'blink-ripgrep' },
     { src = 'https://github.com/mgalliou/blink-cmp-tmux' },
   })
 
