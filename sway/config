@@ -71,7 +71,7 @@ exec swayidle -w \
       xkb_layout "us,th"
       xkb_options "grp:caps_toggle"
       repeat_delay 250
-      repeat_rate 40
+      repeat_rate 65
   }
 #
 # You can also configure each device individually.
