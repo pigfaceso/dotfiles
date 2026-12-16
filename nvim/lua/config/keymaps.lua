@@ -1,4 +1,10 @@
 -- Normal Mode
+if vim.fn.has('nvim-0.13') == 1 then
+  vim.keymap.set('n', '-', '<Plug>(nvim-dir-up)', { desc = 'dir.lua', silent = true })
+  vim.keymap.set('n', '<leader>c', '<cmd>connect<cr>', { desc = 'Connect', silent = true })
+else
+  vim.keymap.set('n', '-', function() vim.cmd.Explore() end, { desc = 'Explore', silent = true })
+end
 vim.keymap.set('n', '<C-d>', '<C-d>zz', { desc = 'Page Down' })
 vim.keymap.set('n', '<C-u>', '<C-u>zz', { desc = 'Page Up' })
 vim.keymap.set({'n', 'v'}, '<leader>y', '\"+y', { desc = 'Yank to clipboard' })
@@ -10,7 +16,6 @@ vim.keymap.set('n', '<leader>b', '<cmd>buffers<cr>:b <cword>', { desc = 'Buffers
 vim.keymap.set('n', '<leader>m', function() vim.cmd.make() end, { desc = 'Make', silent = false })
 vim.keymap.set('n', '<leader>j', function() vim.cmd.jump() end, { desc = 'JumpLists', silent = false })
 vim.keymap.set('n', '<leader>d', function() vim.diagnostic.setqflist() vim.cmd.copen() end, { desc = 'Diagnostic quickfix', silent = true })
-vim.keymap.set('n', '-', function() vim.cmd.Explore() end, { desc = 'Explore', silent = true })
 vim.keymap.set('n', '<C-f>', '<cmd>!tmux neww tmux-sessionizer<cr>', { desc = 'tmux-sessionizer', silent = true })
 
 -- Visual Mode
