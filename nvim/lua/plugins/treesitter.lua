@@ -5,6 +5,7 @@ vim.pack.add({
 })
 
 local filetypes = {
+  'astro',
   'bash',
   'blade',
   'c',

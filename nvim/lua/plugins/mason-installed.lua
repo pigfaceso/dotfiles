@@ -1,6 +1,7 @@
 local M = {}
 
 M.lsp = {
+  ['astro'] = 'astro-language-server',
   ['clangd'] = 'clangd',
   ['cssls'] = 'css-lsp',
   ['bashls'] = 'bash-language-server',
