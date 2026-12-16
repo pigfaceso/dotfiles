@@ -16,4 +16,4 @@ cd ~/.config/dotfiles
 
 ## Reference
 
-- [](https://github.com/ThePrimeagen/tmux-sessionizer)
+- [https://github.com/ThePrimeagen/tmux-sessionizer](https://github.com/ThePrimeagen/tmux-sessionizer)
