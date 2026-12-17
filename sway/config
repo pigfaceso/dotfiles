@@ -31,7 +31,8 @@ workspace_layout tabbed
 #
 # Default wallpaper (more resolutions are available in /usr/share/backgrounds/sway/)
 # output * bg /usr/share/backgrounds/sway/Sway_Wallpaper_Blue_1920x1080.png fill
-output * bg /usr/share/wallpapers/pixel-sky.jpg fill
+# output * bg /usr/share/wallpapers/pixel-sky.jpg fill
+output * bg /usr/share/wallpapers/alpine-lake-pixelate-20.png fill
 
 #
 # Example configuration:
@@ -103,6 +104,9 @@ exec swayidle -w \
 
     # Swaylock
     bindsym $mod+Alt+l exec swaylock -f -c 000000
+
+    # Zoom
+    bindsym $mod+z exec hyprmag
 
     # NetworkManager TUI
     bindsym $mod+n exec alacritty --title nmtui-connect --class float-term -e nmtui-connect
