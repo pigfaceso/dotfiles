@@ -17,10 +17,6 @@ export HISTCONTROL="erasedups:ignoreboth"
 export HISTFILESIZE=-1
 export HISTSIZE=-1
 export HISTIGNORE="..:...:....:pwd:ls:ll:l:cd:clear:cl:exit:history:hostname:date:vi:vim:nvim:make:tmux-sessionizer:kew"
-export SUDO_EDITOR=vi
-export EDITOR=nvim
-export VISUAL=nvim
-export WWW_HOME="https://lite.duckduckgo.com/lite/"
 
 export FZF_CTRL_T_OPTS="
   --walker-skip .git,node_modules,target
