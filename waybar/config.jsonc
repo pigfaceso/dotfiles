@@ -17,6 +17,8 @@
     "modules-right": [
       "idle_inhibitor",
       "sway/language",
+      "cpu",
+      "memory",
       // "network",
       "pulseaudio",
       "backlight",
