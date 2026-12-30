@@ -10,7 +10,7 @@
       "version": "1.0.0 - 2.0.0"
     },
     "catppuccin": {
-      "rev": "edefef779ab08ce1a4a404713e3012b0d202bd35",
+      "rev": "0fc09c2756ba025daca0ade5134665cadd78c5c9",
       "src": "https://github.com/catppuccin/nvim"
     },
     "cloak": {
@@ -30,7 +30,7 @@
       "src": "https://github.com/lewis6991/gitsigns.nvim"
     },
     "leap": {
-      "rev": "12480c437552fdcfa170cfb50bd7515682bf67a8",
+      "rev": "dbf9da73d1c70716a674fe3aafd1afa51a11bd23",
       "src": "https://codeberg.org/andyg/leap.nvim"
     },
     "mason": {
@@ -46,28 +46,28 @@
       "src": "https://github.com/nvim-mini/mini.pick"
     },
     "nvim-autopairs": {
-      "rev": "3172f40c16563db871a58f20d205c710ad782311",
+      "rev": "f44225babc62e66ab77e4a9ab3af5223cbe518e4",
       "src": "https://github.com/windwp/nvim-autopairs"
     },
     "nvim-lspconfig": {
-      "rev": "f196f193519c804a86a0bf84d31663c3e80f6625",
+      "rev": "57a0b8f0d20062ba0f8bf821f02eec96c99461d9",
       "src": "https://github.com/neovim/nvim-lspconfig"
     },
     "nvim-tree": {
-      "rev": "017a2e40d926b3a7f6683400696d53a0fdd23a54",
+      "rev": "954694c9383f91b183d934688f8e1824a89a25d8",
       "src": "https://github.com/nvim-tree/nvim-tree.lua"
     },
     "nvim-treesitter": {
-      "rev": "194492ac65136f5ad94e1815624cc8c2c59851c1",
+      "rev": "799ee3486d9d11f809252d3674a621964c91d9c1",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter"
     },
     "nvim-treesitter-textobjects": {
-      "rev": "5c7b0263797dfd1bd6202f2b219f3b53a80b2187",
+      "rev": "34c0fd669f59b4e4f3d5d0e35989007cce9d7a4c",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter-textobjects",
       "version": "'main'"
     },
     "nvim-ts-autotag": {
-      "rev": "dbecc3dacf47cfb6a68c444fc2243034986a61ee",
+      "rev": "1d0a655cbb22cfd01d489bf95e990b40d075b477",
       "src": "https://github.com/windwp/nvim-ts-autotag"
     },
     "nvim-ts-context-commentstring": {
@@ -75,11 +75,11 @@
       "src": "https://github.com/JoosepAlviste/nvim-ts-context-commentstring"
     },
     "nvim-web-devicons": {
-      "rev": "a4ae0b8c865d28e45eb364168ec0548cc54ab82b",
+      "rev": "1058ecdb7f3b6395dd464b02581ee0e4b1ff44d9",
       "src": "https://github.com/nvim-tree/nvim-web-devicons"
     },
     "quicker": {
-      "rev": "1f2d24cba52d2cd6ab48a99a8a62df7e67a9cb69",
+      "rev": "20aec20f2685cc7df04966f51b9d47f6ed5a98a2",
       "src": "https://github.com/stevearc/quicker.nvim"
     },
     "treesj": {
@@ -97,6 +97,10 @@
     "which-key": {
       "rev": "3aab2147e74890957785941f0c1ad87d0a44c15a",
       "src": "https://github.com/folke/which-key.nvim"
+    },
+    "zdiff.nvim": {
+      "rev": "2fed32c25c99be11b743f5c984f482e974d8ecf8",
+      "src": "https://github.com/martindur/zdiff.nvim"
     }
   }
 }
