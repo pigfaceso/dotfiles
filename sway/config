@@ -109,7 +109,7 @@ exec swayidle -w \
     bindsym $mod+Alt+l exec swaylock -f -c 000000
 
     # Zoom
-    bindsym $mod+z exec hyprmag
+    bindsym $mod+z exec swayzoom
 
     # NetworkManager TUI
     bindsym $mod+n exec alacritty --title nmtui-connect --class float-term -e nmtui-connect
