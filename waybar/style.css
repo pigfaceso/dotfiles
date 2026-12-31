@@ -78,7 +78,9 @@ button {
     padding: 0 5px;
     margin: 0 5px;
     color: @fg;
+    min-width: 16px;
 }
+
 #keyboard-state > label {
     padding: 0 5px;
 }
