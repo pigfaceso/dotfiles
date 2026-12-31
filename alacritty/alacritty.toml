@@ -1,9 +1,7 @@
-[colors.cursor]
-cursor = "#bdfe58"
-
-[colors.primary]
-background = "#1c1c1c"
-foreground = "#c0c0c0"
+[general]
+import = [
+  "~/.config/alacritty/themes/github-dark.toml"
+]
 
 [terminal]
 shell = { program = "/bin/bash", args = ["-l"] }
@@ -13,7 +11,7 @@ osc52 = "CopyPaste"
 TERM = "xterm-256color"
 
 [font]
-size = 10
+size = 14
 
 [font.normal]
 family = "AdwaitaMono Nerd Font"
