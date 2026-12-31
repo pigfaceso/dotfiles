@@ -18,6 +18,7 @@ ln -s $DOTFILES_DIR/bash/.inputrc $HOME
 # Config path
 ln -s $DOTFILES_DIR/sway $LOCAL_CONFIG_DIR
 ln -s $DOTFILES_DIR/swaylock $LOCAL_CONFIG_DIR
+ln -s $DOTFILES_DIR/swayzoom $LOCAL_CONFIG_DIR
 ln -s $DOTFILES_DIR/waybar $LOCAL_CONFIG_DIR
 ln -s $DOTFILES_DIR/kanshi $LOCAL_CONFIG_DIR
 ln -s $DOTFILES_DIR/dunst $LOCAL_CONFIG_DIR

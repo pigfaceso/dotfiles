@@ -1,0 +1,17 @@
+# swayzoom config. One "name = value" per line; '#' starts a comment.
+# Delete a line (or the whole file) to get the default back. Read once at start.
+
+# Zoom
+min_scale = 1.0          # smallest zoom; 1 = whole screen. Below 1 zooms out (black around), e.g. 0.01
+scroll_speed = 3.5       # zoom added per wheel notch or +/- press
+scale_friction = 4.0     # how fast the smooth zoom slows down (higher = stops sooner)
+
+# Pan
+drag_friction = 6.0      # how fast a fling slows down (higher = stops sooner)
+velocity_threshold = 15.0  # fling stops below this speed (pixels/second)
+
+# Flashlight (f toggles, Ctrl + wheel or Ctrl + +/- resizes)
+flashlight_radius = 200.0          # starting radius in pixels
+flashlight_radius_step = 400.0     # radius change per notch or Ctrl + +/- press
+flashlight_radius_friction = 10.0  # how fast the radius change slows down
+flashlight_shadow = 0.8            # darkness outside the circle, 0 (none) to 1 (black)
