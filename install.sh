@@ -14,6 +14,8 @@ ln -s $DOTFILES_DIR/bash/.git-prompt.sh $HOME
 ln -s $DOTFILES_DIR/bash/.bash_profile $HOME
 ln -s $DOTFILES_DIR/bash/.bashrc $HOME
 ln -s $DOTFILES_DIR/bash/.inputrc $HOME
+ln -s $DOTFILES_DIR/zsh/.zshrc $HOME
+ln -s $DOTFILES_DIR/zsh/.zprofile $HOME
 
 # Config path
 ln -s $DOTFILES_DIR/sway $LOCAL_CONFIG_DIR

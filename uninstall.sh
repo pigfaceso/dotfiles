@@ -12,6 +12,8 @@ unlink $HOME/.git-prompt.sh
 unlink $HOME/.bash_profile
 unlink $HOME/.bashrc
 unlink $HOME/.inputrc
+unlink $HOME/.zshrc
+unlink $HOME/.zprofile
 unlink $HOME/.nnn
 
 # Config path
