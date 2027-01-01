@@ -37,6 +37,10 @@ fi
 
 [[ -f $HOME/.nix-profile/etc/profile.d/hm-session-vars.sh ]] && source "$HOME/.nix-profile/etc/profile.d/hm-session-vars.sh"
 
+
+# If running from tty1 start sway
+# [ "$(tty)" = "/dev/tty1" ] && exec start-sway
+
 # Auto-launch Sway on TTY1 login
 # if [ "$(tty)" = "/dev/tty1" ]; then
 #     read -p "Start Sway? [y]es or [n]o: " -n 1 -r
