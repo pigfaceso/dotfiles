@@ -21,7 +21,7 @@ set $term alacritty
 # set $term ghostty
 
 # Your preferred application launcher
-set $menu rofi -show combi -combi-modes "window,run,drun,ssh"
+set $menu rofi -show combi -combi-modes "run,drun,ssh,window"
 # set $menu wmenu-run
 
 # Layout default
